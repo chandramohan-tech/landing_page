@@ -1,0 +1,485 @@
+.green-hour-app {
+  background: transparent;
+}
+
+.green-hour-app .glass {
+  border: 1px solid var(--glass-border);
+  border-radius: var(--panel-radius);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+
+.green-hour-app .glass.glass--inner {
+  border-radius: var(--inner-radius);
+  background-color: var(--glass-inner-fill);
+  box-shadow: var(--glass-highlight);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+.green-hour-app .glass.glass--pill {
+  border-radius: var(--pill-radius);
+}
+
+.green-hour-app .glossy-card.glass:not(.contact-modal):hover,
+.green-hour-app .trending-product-card.glass:hover {
+  border-color: var(--glass-hover-border);
+  box-shadow: var(--glass-shadow-hover), var(--glass-highlight);
+  transform: translateY(-3px);
+}
+
+.green-hour-app .trending-products-section {
+  --prod-forest: var(--theme-heading);
+  --prod-emerald: var(--theme-accent);
+  --prod-mint: var(--theme-icon-bg);
+  --prod-soft: transparent;
+  --prod-white: var(--glass-fill);
+  --prod-gold: var(--theme-accent);
+  --prod-card-border: var(--glass-border);
+  --prod-card-hover: var(--theme-hover-surface);
+  --prod-card-hover-border: var(--glass-hover-border);
+  --prod-card-shadow: var(--glass-shadow);
+  --prod-card-hover-shadow: var(--glass-shadow-hover);
+  --prod-focus: var(--theme-focus);
+  background: rgba(6, 40, 28, 0.10);
+}
+
+.green-hour-app .trending-product-card.glass {
+  border-radius: var(--inner-radius);
+  --glass-hover-border: rgba(5, 150, 105, 0.55);
+  --glass-shadow-hover: 0 14px 32px rgba(5, 150, 105, 0.20);
+  --prod-card-hover-name: #065F46;
+  --prod-explore-color: #065F46;
+  transition: transform 0.3s ease-out, border-color 0.3s ease-out, box-shadow 0.3s ease-out;
+}
+
+[data-theme="dark"] .green-hour-app .trending-product-card.glass {
+  --prod-card-hover-name: #E3F4EA;
+  --prod-explore-color: #E3F4EA;
+}
+
+.green-hour-app .trending-products-section .trending-product-card.glass:hover,
+.green-hour-app .trending-products-section .trending-product-card.glass:focus-visible {
+  transform: translateY(-6px);
+  border-color: var(--glass-hover-border);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow-hover);
+}
+
+.green-hour-app .trending-products-section .trending-product-card.glass:hover .trending-product-image,
+.green-hour-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-image {
+  transform: scale(1.08);
+}
+
+.green-hour-app .trending-products-section .trending-product-card.glass:hover .trending-product-name,
+.green-hour-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-name {
+  color: var(--prod-card-hover-name);
+}
+
+.green-hour-app .trending-products-section .trending-product-card.glass:hover .trending-product-explore,
+.green-hour-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-explore {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.green-hour-app .trending-product-visual--icon {
+  border: 0;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  color: #065F46;
+}
+
+.green-hour-app .project-card.glass,
+.green-hour-app .faq-item.glass,
+.green-hour-app .contact-inline-card.glass,
+.green-hour-app .contact-modal.glass {
+  border-radius: var(--panel-radius);
+}
+
+.green-hour-app .contact-modal.glass:hover {
+  border-color: var(--glass-border);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+  transform: none;
+}
+
+.green-hour-app .project-card:hover,
+.green-hour-app .projects-section .project-card:hover {
+  border-color: var(--glass-hover-border);
+  box-shadow: var(--glass-shadow-hover), var(--glass-highlight);
+  transform: translateY(-3px);
+}
+
+.green-hour-app .project-card__badge {
+  border-color: transparent;
+  border-radius: var(--pill-radius);
+  background-color: var(--status-amber-fill);
+  color: var(--status-amber);
+}
+
+.green-hour-app .project-card__badge--solar {
+  border-color: var(--status-amber-border);
+  background-color: var(--status-amber-fill);
+  color: var(--status-amber);
+}
+
+.green-hour-app .project-card__badge--wind {
+  border-color: var(--status-sky-border);
+  background-color: var(--status-sky-fill);
+  color: var(--status-sky);
+}
+
+.green-hour-app .project-card__badge--hybrid {
+  border-color: var(--status-green-border);
+  background-color: var(--status-green-fill);
+  color: var(--status-green);
+}
+
+.green-hour-app .faq-section .faq-item:hover,
+.green-hour-app .faq-section .faq-item:hover:not(.faq-item--open) {
+  border-color: var(--glass-hover-border);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow-hover), var(--glass-highlight);
+  transform: translateY(-3px);
+}
+
+.green-hour-app .faq-section .faq-item--open {
+  border-color: var(--glass-hover-border);
+  background-color: var(--glass-fill);
+  background-image: none;
+}
+
+.green-hour-app .faq-section .faq-item--open:hover {
+  transform: translateY(-3px);
+}
+
+.green-hour-app .contact-inline-meta > div.glass--inner {
+  border-color: var(--glass-border);
+}
+
+.green-hour-app .hero-ui .hero-news-card.glass {
+  border-radius: var(--panel-radius);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+}
+
+.green-hour-app .hero-ui .hero-news-card.glass:hover {
+  border-color: var(--glass-hover-border);
+  box-shadow: var(--glass-shadow-hover), var(--glass-highlight);
+  transform: translate3d(0, calc(var(--hero-ui-y, 0px) - 3px), 0);
+}
+
+.green-hour-app .hero-product-card.glass {
+  border-radius: var(--panel-radius);
+}
+
+.green-hour-app .navbar {
+  top: 14px;
+  left: 14px;
+  width: calc(100% - 28px);
+}
+
+.green-hour-app .navbar__pill.glass {
+  border-radius: var(--pill-radius);
+  border-bottom: 1px solid var(--glass-border);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+}
+
+.green-hour-app .navbar--scrolled .navbar__pill.glass {
+  background-color: var(--glass-fill);
+  border-bottom-color: var(--glass-border);
+}
+
+.green-hour-app .navbar__link:hover {
+  color: var(--theme-nav-text);
+}
+
+.green-hour-app .navbar__item--open > .navbar__link {
+  padding-inline: 10px;
+  border-radius: var(--pill-radius);
+  background-color: var(--theme-action);
+  color: var(--theme-action-text);
+}
+
+.green-hour-app .navbar__item--open > .navbar__link::after {
+  display: none;
+}
+
+.green-hour-app .navbar__dropdown.glass,
+.green-hour-app .navbar__search-panel.glass,
+.green-hour-app .navbar__mobile-drawer.glass {
+  border-radius: var(--panel-radius);
+  background-color: var(--glass-fill);
+  box-shadow: var(--glass-shadow), var(--glass-highlight);
+}
+
+.green-hour-app .navbar__search-input-wrap.glass--inner {
+  border-radius: var(--inner-radius);
+  background-color: var(--glass-inner-fill);
+}
+
+.green-hour-app .navbar__search-input {
+  color: var(--theme-nav-text);
+}
+
+.green-hour-app .navbar__search-input::placeholder {
+  color: var(--theme-small-text);
+}
+
+.green-hour-app .btn-primary-lime,
+.green-hour-app .navbar__cta,
+.green-hour-app .navbar__mobile-cta,
+.green-hour-app .final-cta-btn {
+  border-radius: var(--pill-radius);
+  background-color: var(--theme-action);
+  color: var(--theme-action-text);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35);
+}
+
+.green-hour-app .btn-primary-lime:hover,
+.green-hour-app .navbar__cta:hover,
+.green-hour-app .navbar__mobile-cta:hover,
+.green-hour-app .final-cta-btn:hover {
+  border-color: var(--theme-action);
+  background-color: var(--theme-action-hover);
+  box-shadow: var(--lime-glow);
+}
+
+.green-hour-app .btn-glass-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: var(--pill-radius);
+  background-color: transparent;
+  color: var(--theme-heading);
+  box-shadow: none;
+}
+
+.green-hour-app .btn-glass-secondary:hover {
+  border-color: var(--lime-accent);
+  background-color: transparent;
+  color: var(--theme-heading);
+  box-shadow: none;
+}
+
+.green-hour-app .projects-filters.glass {
+  border-radius: var(--pill-radius);
+  background-color: var(--glass-fill);
+}
+
+.green-hour-app .projects-filter-btn--active {
+  border: 1px solid #F5B700;
+  border-radius: var(--pill-radius);
+  background-color: #F5B700;
+  color: #1F2A37;
+  box-shadow: none;
+}
+
+.green-hour-app .projects-filter-btn--active:hover {
+  border-color: #FFC926;
+  background-color: #FFC926;
+  color: #1F2A37;
+  box-shadow: none;
+}
+
+.green-hour-app .projects-filter-btn:focus-visible {
+  outline: 2px solid var(--theme-focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 1px var(--theme-focus-contrast);
+}
+
+.green-hour-app .projects-filter-btn:not(.projects-filter-btn--active) {
+  border: 1px solid var(--glass-border);
+  border-radius: var(--pill-radius);
+  background-color: var(--glass-inner-fill);
+  color: #064E3B;
+}
+
+[data-theme="dark"] .green-hour-app .projects-filter-btn:not(.projects-filter-btn--active) {
+  color: #E3F4EA;
+}
+
+.green-hour-app .projects-filter-btn:not(.projects-filter-btn--active):hover {
+  background-color: var(--theme-hover-surface);
+  color: #064E3B;
+}
+
+[data-theme="dark"] .green-hour-app .projects-filter-btn:not(.projects-filter-btn--active):hover {
+  color: #E3F4EA;
+}
+
+.green-hour-app .solutions-kicker,
+.green-hour-app .final-cta-pill {
+  border-radius: var(--pill-radius);
+  background-color: var(--theme-pill-bg);
+  border-color: var(--theme-pill-border);
+  color: var(--theme-pill-text);
+}
+
+.green-hour-app .projects-section .solutions-kicker {
+  color: #064E3B;
+}
+
+[data-theme="dark"] .green-hour-app .projects-section .solutions-kicker {
+  color: #E3F4EA;
+}
+
+.green-hour-app .navbar__logo-mark,
+.green-hour-app .navbar__search-btn,
+.green-hour-app .navbar__theme-btn,
+.green-hour-app .navbar__menu-btn,
+.green-hour-app .navbar__mobile-theme-btn {
+  background-color: var(--theme-icon-bg);
+  border-color: var(--theme-icon-border);
+}
+
+.green-hour-app .navbar__search-btn:hover,
+.green-hour-app .navbar__search-btn--active,
+.green-hour-app .navbar__theme-btn:hover,
+.green-hour-app .navbar__menu-btn:hover {
+  border-color: var(--glass-hover-border);
+  background-color: var(--theme-hover-surface);
+  color: var(--theme-heading);
+}
+
+.green-hour-app .navbar__mobile-link,
+.green-hour-app .navbar__mobile-sublink {
+  color: var(--theme-small-text);
+}
+
+.green-hour-app .navbar__mobile-link--active {
+  border-radius: var(--pill-radius);
+  background-color: var(--theme-action);
+  color: var(--theme-action-text);
+}
+
+.green-hour-app .footer-link:hover {
+  color: var(--theme-accent-text);
+}
+
+.green-hour-app .contact-inline-meta span,
+.green-hour-app .contact-modal__success,
+.green-hour-app .hero-news__date,
+.green-hour-app .hero-news__headline,
+.green-hour-app .hero-news__meta,
+.green-hour-app .contact-inline-copy,
+.green-hour-app .footer-brand-sub,
+.green-hour-app .footer-copy,
+.green-hour-app .footer-link,
+.green-hour-app .navbar__dropdown-desc {
+  color: var(--theme-small-text);
+}
+
+.green-hour-app .contact-modal__input {
+  border-radius: var(--inner-radius);
+  background-color: var(--glass-inner-fill);
+  color: var(--theme-heading);
+}
+
+.green-hour-app .contact-modal__input::placeholder {
+  color: var(--theme-small-text);
+}
+
+.green-hour-app .contact-modal__input:focus-visible {
+  border-color: var(--theme-focus);
+}
+
+.green-hour-app .contact-modal__close {
+  border-radius: var(--inner-radius);
+  background-color: var(--theme-control-surface);
+}
+
+.green-hour-app .contact-modal__success {
+  border-color: var(--theme-icon-border);
+  border-radius: var(--inner-radius);
+  background-color: var(--theme-icon-bg);
+}
+
+.green-hour-app .site-footer {
+  background-color: transparent;
+}
+
+.green-hour-app .back-to-top__button {
+  border-color: var(--glass-border);
+  background-color: var(--glass-fill);
+  color: var(--theme-heading);
+  -webkit-backdrop-filter: var(--glass-blur);
+  backdrop-filter: var(--glass-blur);
+}
+
+.green-hour-app :where(button, a, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--theme-focus);
+  outline-offset: 2px;
+  box-shadow: 0 0 0 1px var(--theme-focus-contrast);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  :root {
+    --glass-fill: var(--glass-fallback);
+    --glass-inner-fill: var(--glass-fallback);
+    --glass-blur: none;
+  }
+
+  .green-hour-app .glass,
+  .green-hour-app .navbar__pill.glass,
+  .green-hour-app .navbar__dropdown.glass,
+  .green-hour-app .navbar__search-panel.glass,
+  .green-hour-app .navbar__mobile-drawer.glass,
+  .green-hour-app .glass.glass--inner,
+  .green-hour-app .contact-modal__input {
+    background-color: var(--glass-fallback);
+  }
+}
+
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+  :root {
+    --glass-fill: var(--glass-fallback);
+    --glass-inner-fill: var(--glass-fallback);
+    --glass-blur: none;
+  }
+
+  .green-hour-app .glass,
+  .green-hour-app .navbar__pill.glass,
+  .green-hour-app .navbar__dropdown.glass,
+  .green-hour-app .navbar__search-panel.glass,
+  .green-hour-app .navbar__mobile-drawer.glass,
+  .green-hour-app .glass.glass--inner,
+  .green-hour-app .contact-modal__input {
+    background-color: var(--glass-fallback);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+
+  .green-hour-app .back-to-top__button {
+    background-color: var(--glass-fallback);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .green-hour-app .trending-products-section .trending-product-card.glass,
+  .green-hour-app .trending-products-section .trending-product-card.glass .trending-product-image,
+  .green-hour-app .trending-products-section .trending-product-card.glass .trending-product-name,
+  .green-hour-app .trending-products-section .trending-product-card.glass .trending-product-explore {
+    transition: none;
+  }
+
+  .green-hour-app .glossy-card.glass:not(.contact-modal):hover,
+  .green-hour-app .trending-product-card.glass:hover,
+  .green-hour-app .projects-section .project-card.glass:hover,
+  .green-hour-app .faq-section .faq-item.glass:hover,
+  .green-hour-app .faq-section .faq-item.glass:hover:not(.faq-item--open),
+  .green-hour-app .hero-ui .hero-news-card.glass:hover {
+    transform: none;
+  }
+
+  .green-hour-app .trending-products-section .trending-product-card.glass:hover,
+  .green-hour-app .trending-products-section .trending-product-card.glass:focus-visible,
+  .green-hour-app .trending-products-section .trending-product-card.glass:hover .trending-product-image,
+  .green-hour-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-image,
+  .green-hour-app .trending-products-section .trending-product-card.glass:hover .trending-product-explore,
+  .green-hour-app .trending-products-section .trending-product-card.glass:focus-visible .trending-product-explore {
+    transform: none;
+  }
+}
